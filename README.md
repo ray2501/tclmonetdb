@@ -57,7 +57,7 @@ It is necessary to create a soft link by yourself
 
 For example,
 
-    sudo ln -s libmapi-11.55.3.so.28.0.5 libmapi.so.28
+    sudo ln -s libmapi-11.55.5.so.28.0.6 libmapi.so.28
 
 
 Related Extension
